@@ -4,7 +4,7 @@
   "description": "U.S. real estate data by ZIP: value, rent, cap rate, cash flow, vacancy, schools, landlord laws.",
   "status": "active",
   "websiteUrl": "https://repit.org/mcp/",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "remotes": [
     {
       "type": "streamable-http",
@@ -23,5 +23,18 @@
       ]
     }
   ],
-  "title": "Repit U.S. Real Estate Market Data"
+  "title": "Repit U.S. Real Estate Market Data",
+  "repository": {
+    "url": "https://github.com/zerackam/repit-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://repit.org/wp-content/uploads/2025/12/cropped-repit-192x192.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "192x192"
+      ]
+    }
+  ]
 }
