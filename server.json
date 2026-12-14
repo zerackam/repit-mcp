@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "org.repit/market-data",
+  "description": "U.S. real estate data by ZIP: value, rent, cap rate, cash flow, vacancy, schools, landlord laws.",
+  "status": "active",
+  "websiteUrl": "https://repit.org/mcp/",
+  "version": "1.2.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://repit.org/wp-json/repit/v1/connect"
+    },
+    {
+      "type": "streamable-http",
+      "url": "https://repit.org/wp-json/repit/v1/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer rmk_... key. Free key (50 calls/day) with a free account at https://repit.org/mcp/. Without a key: profile, area, nearby and landlord-law tools, 5 calls/day.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "title": "Repit U.S. Real Estate Market Data"
+}
