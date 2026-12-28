@@ -1,10 +1,10 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "org.repit/market-data",
-  "description": "U.S. real estate data by ZIP: value, rent, cap rate, cash flow, vacancy, schools, landlord laws.",
+  "description": "U.S. real estate data by ZIP, city, metro: values, rents, HUD rents, rental calculator, laws",
   "status": "active",
   "websiteUrl": "https://repit.org/mcp/",
-  "version": "1.2.1",
+  "version": "1.3.0",
   "remotes": [
     {
       "type": "streamable-http",
@@ -16,7 +16,7 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Optional Bearer rmk_... key. Free key (50 calls/day) with a free account at https://repit.org/mcp/. Without a key: profile, area, nearby and landlord-law tools, 5 calls/day.",
+          "description": "Optional Bearer rmk_... key. Free key (50 calls/day) with a free account at https://repit.org/mcp/. Without a key, 5 calls/day: ZIP and area profiles, HUD rents, rental calculator, schools, landlord laws and more.",
           "isRequired": false,
           "isSecret": true
         }
