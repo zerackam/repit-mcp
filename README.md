@@ -51,8 +51,8 @@ All tools only read data, except `report_missing_data`, which sends Repit a shor
 | `schools_near_zip` | Public schools in or near a ZIP: grade, class size, spending | Open |
 | `colleges_near_zip` | Colleges near a ZIP: acceptance, graduation, tuition, earnings, students renting off campus | Open |
 | `neighborhoods` | Neighborhoods for a ZIP or a city, or by name | Open |
-| `market_watch` | Prices by home type and bedroom count, distance from peak, 2008 and 2022 drops, Redfin price per sq ft, for a ZIP, city, county, metro, state or the U.S. | Open |
-| `fair_market_rents` | HUD Fair Market Rents (the basis for Section 8 voucher limits), studio to 4 bedrooms, for a ZIP, or the range across a city, county, metro or state with the ZIPs where the rent is highest for the price | Open |
+| `market_watch` | Prices by home type and bedroom count, distance from peak, 2008 and 2022 drops, Redfin price per sq ft, for a ZIP, up to 20 ZIPs in one request, or a city, county, metro, state or the U.S. | Open |
+| `fair_market_rents` | HUD Fair Market Rents (the basis for Section 8 voucher limits), studio to 4 bedrooms, for a ZIP or up to 20 ZIPs in one request, or the range across a city, county, metro or state with the ZIPs where the rent is highest for the price | Open |
 | `rental_calculator` | One deal with your own numbers: cash flow, cap rate, cash-on-cash return, debt coverage, cash needed and break-even rent, with every assumption listed | Open |
 | `zip_history` | Year-by-year home value and rent history for a ZIP | Investor |
 | `search_markets` | Filter ZIPs by price, cap rate, growth, vacancy, state and more | Investor |
@@ -78,6 +78,7 @@ All tools only read data, except `report_missing_data`, which sends Repit a shor
 - "What are Tennessee's landlord rules, and how does Shelby County look for rentals?"
 - "Which schools and colleges are near 38138?"
 - "Which Dallas-Fort Worth ZIPs have the highest Section 8 rents for the price?"
+- "Show Section 8 rents for 74127, 74066, 74129 and 74126."
 - "A duplex in 38114 is $180,000 and rents for $1,900. Does it cash flow with 20% down at 7.5%?"
 
 ## Where the numbers come from
